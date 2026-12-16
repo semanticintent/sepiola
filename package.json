@@ -21,7 +21,7 @@
     "@playwright/test": "1.63.0",
     "ajv": "8.20.0",
     "ajv-formats": "3.0.1",
-    "vite": "8.2.2",
+    "vite": "8.4.4",
     "vite-plugin-singlefile": "2.3.3",
     "vitest": "5.0.0",
     "wrangler": "4.129.0"
